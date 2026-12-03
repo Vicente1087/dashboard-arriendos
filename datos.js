@@ -1,47 +1,53 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-11-18T09:37:24.975Z
+// Última actualización: 2026-12-03T13:11:15.295Z
 
-const ULTIMA_ACTUALIZACION = "2026-11-18T09:37:24.978Z";
+const ULTIMA_ACTUALIZACION = "2026-12-03T13:11:15.297Z";
 const TAB_MES = {
-  "mesActual": "2026-11",
-  "mesPasado": "2026-10",
-  "mesAntesDelPasado": "2026-09",
+  "mesActual": "2026-12",
+  "mesPasado": "2026-11",
+  "mesAntesDelPasado": "2026-10",
   "actual": {
-    "total": 9170414,
-    "pagando": 21,
+    "total": 7588852,
+    "pagando": 15,
     "totalPropiedades": 23,
     "pendientes": [
       "Carmén Sylva 2850, Of. 3",
-      "Callao/Vecinal 2970, Of. 903 + Estacionamiento 120"
+      "Callao 3600 Dpto 305 (Hendaya)",
+      "Callao/Vecinal 2970, Of. 903 + Estacionamiento 120",
+      "Madison Vitacura 2909, Of. 815 Estacionamiento 201",
+      "Callao/Vecinal 2970, Of. 318 + Estacionamiento 161",
+      "La Dehesa 1201, Estacionamiento 298",
+      "La Dehesa 1201, Estacionamiento 299",
+      "Bodega 4 Carmen Sylva 2315"
     ]
   },
   "pasado": {
-    "total": 9914284,
+    "total": 10030822,
     "pagando": 23,
     "totalPropiedades": 23,
     "pendientes": []
   },
-  "totalMesAntesDelPasado": 8555846,
+  "totalMesAntesDelPasado": 9914284,
   "totalesMismoMesAniosAnteriores": {
-    "2020": 2107062,
-    "2021": 3124896,
-    "2022": 3969198,
-    "2023": 5250398,
-    "2024": 5709754,
-    "2025": 5747909
+    "2020": 1933587,
+    "2021": 3567564,
+    "2022": 4011366,
+    "2023": 5169122,
+    "2024": 5909746,
+    "2025": 5759411
   }
 };
 const TAB_ANIO = {
   "anioActual": 2026,
-  "mesesIncluidos": 10,
-  "acumuladoAnioActual": 73751075,
+  "mesesIncluidos": 11,
+  "acumuladoAnioActual": 83781897,
   "acumuladoMismoRangoAniosAnteriores": {
-    "2020": 22931241,
-    "2021": 27457127,
-    "2022": 39674495,
-    "2023": 47124564,
-    "2024": 54479328,
-    "2025": 62265935
+    "2020": 24864828,
+    "2021": 31024691,
+    "2022": 43685861,
+    "2023": 52293686,
+    "2024": 60389074,
+    "2025": 68025346
   },
   "anioPasado": 2025,
   "totalAnioPasado": 73515515,
