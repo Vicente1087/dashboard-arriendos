@@ -1,7 +1,7 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-03T13:11:19.654Z
+// Última actualización: 2026-12-03T14:48:46.710Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-03T13:11:19.655Z";
+const ULTIMA_ACTUALIZACION = "2026-12-03T14:48:46.710Z";
 const TAB_MES = {
   "mesActual": "2026-12",
   "mesPasado": "2026-11",
