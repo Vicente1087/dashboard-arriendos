@@ -1,20 +1,19 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-03T14:48:46.710Z
+// Última actualización: 2026-12-04T20:32:46.536Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-03T14:48:46.710Z";
+const ULTIMA_ACTUALIZACION = "2026-12-04T20:32:46.536Z";
 const TAB_MES = {
   "mesActual": "2026-12",
   "mesPasado": "2026-11",
   "mesAntesDelPasado": "2026-10",
   "actual": {
-    "total": 7588852,
-    "pagando": 15,
+    "total": 7879028,
+    "pagando": 16,
     "totalPropiedades": 23,
     "pendientes": [
       "Carmén Sylva 2850, Of. 3",
       "Callao 3600 Dpto 305 (Hendaya)",
       "Callao/Vecinal 2970, Of. 903 + Estacionamiento 120",
-      "Madison Vitacura 2909, Of. 815 Estacionamiento 201",
       "Callao/Vecinal 2970, Of. 318 + Estacionamiento 161",
       "La Dehesa 1201, Estacionamiento 298",
       "La Dehesa 1201, Estacionamiento 299",
