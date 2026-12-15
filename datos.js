@@ -1,19 +1,17 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-14T03:33:04.126Z
+// Última actualización: 2026-12-15T09:50:34.829Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-14T03:33:04.126Z";
+const ULTIMA_ACTUALIZACION = "2026-12-15T09:50:34.829Z";
 const TAB_MES = {
   "mesActual": "2026-12",
   "mesPasado": "2026-11",
   "mesAntesDelPasado": "2026-10",
   "actual": {
-    "total": 8678874,
-    "pagando": 20,
+    "total": 9723874,
+    "pagando": 22,
     "totalPropiedades": 23,
     "pendientes": [
-      "Carmén Sylva 2850, Of. 3",
-      "Callao/Vecinal 2970, Of. 903 + Estacionamiento 120",
-      "Callao/Vecinal 2970, Of. 318 + Estacionamiento 161"
+      "Carmén Sylva 2850, Of. 3"
     ]
   },
   "pasado": {
