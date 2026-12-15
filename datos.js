@@ -1,7 +1,7 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-15T09:50:34.829Z
+// Última actualización: 2026-12-15T15:50:19.143Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-15T09:50:34.829Z";
+const ULTIMA_ACTUALIZACION = "2026-12-15T15:50:19.146Z";
 const TAB_MES = {
   "mesActual": "2026-12",
   "mesPasado": "2026-11",
@@ -54,6 +54,13 @@ const TAB_ANIO = {
   }
 };
 const TAB_PROPIEDADES = [
+  {
+    "propiedad": "6 Norte",
+    "arrendatario": "",
+    "garantiaRaw": "",
+    "vencimientoContrato": "En construcción",
+    "montoUF": "En construcción"
+  },
   {
     "propiedad": "Ahumada 312,  Of.720",
     "arrendatario": "",
