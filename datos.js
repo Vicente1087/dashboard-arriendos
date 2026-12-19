@@ -1,18 +1,16 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-18T17:32:50.009Z
+// Última actualización: 2026-12-19T16:47:22.044Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-18T17:32:50.009Z";
+const ULTIMA_ACTUALIZACION = "2026-12-19T16:47:22.044Z";
 const TAB_MES = {
   "mesActual": "2026-12",
   "mesPasado": "2026-11",
   "mesAntesDelPasado": "2026-10",
   "actual": {
-    "total": 9723874,
-    "pagando": 22,
+    "total": 10014892,
+    "pagando": 23,
     "totalPropiedades": 23,
-    "pendientes": [
-      "Carmén Sylva 2850, Of. 3"
-    ]
+    "pendientes": []
   },
   "pasado": {
     "total": 10030822,
