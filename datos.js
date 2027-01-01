@@ -1,54 +1,76 @@
 // Archivo generado automáticamente por actualizar-datos.js — no editar a mano.
-// Última actualización: 2026-12-31T19:40:27.589Z
+// Última actualización: 2027-01-01T19:37:55.587Z
 
-const ULTIMA_ACTUALIZACION = "2026-12-31T19:40:27.590Z";
+const ULTIMA_ACTUALIZACION = "2027-01-01T19:37:55.587Z";
 const TAB_MES = {
-  "mesActual": "2026-12",
-  "mesPasado": "2026-11",
-  "mesAntesDelPasado": "2026-10",
+  "mesActual": "2027-01",
+  "mesPasado": "2026-12",
+  "mesAntesDelPasado": "2026-11",
   "actual": {
-    "total": 10014892,
-    "pagando": 23,
-    "totalPropiedades": 23,
-    "pendientes": []
+    "total": 1572745,
+    "pagando": 2,
+    "totalPropiedades": 22,
+    "pendientes": [
+      "Carmén Sylva 2315, Dpto 507",
+      "Carmén Sylva 2850, Of. 3",
+      "11 de Septiembre 2909, Dpto 810",
+      "Callao 3600 Dpto 405 (Hendaya)",
+      "Callao 3600 Dpto 305 (Hendaya)",
+      "Callao/Vecinal 2970, Of. 903 + Estacionamiento 120",
+      "Málaga 115, Of. 605",
+      "Madison Vitacura 2909, Of. 815 Estacionamiento 201",
+      "Versalles 3036, Estacionamiento 19",
+      "Callao/Vecinal 2970, Of. 318 + Estacionamiento 161",
+      "San Sebastian 2967, Dpto 1202 (Bd55 y Bx18)",
+      "Málaga 115, Of 710, Estacionamiento 31",
+      "La Dehesa 1201, Estacionamiento 298",
+      "La Dehesa 1201, Estacionamiento 299",
+      "Estacionamiento 6 Carmen Sylva",
+      "Bodega 4 Carmen Sylva 2315",
+      "Dante 4200, Dpto 707, Estacionamiento 12, Bodega 9",
+      "Estacionamiento 201 Madison (que se empieza arrendar aparte)",
+      "Bodega 46 de Málaga 115",
+      "Presidente Riesco 4123 Dpto 78, Estacionamiento 39 Bodega 76"
+    ]
   },
   "pasado": {
-    "total": 10030822,
-    "pagando": 23,
-    "totalPropiedades": 23,
+    "total": 10014892,
+    "pagando": 22,
+    "totalPropiedades": 22,
     "pendientes": []
   },
-  "totalMesAntesDelPasado": 9914284,
+  "totalMesAntesDelPasado": 10030822,
   "totalesMismoMesAniosAnteriores": {
-    "2020": 1933587,
-    "2021": 3567564,
-    "2022": 4011366,
-    "2023": 5169122,
-    "2024": 5909746,
-    "2025": 5759411
+    "2020": 2112527,
+    "2021": 2679564,
+    "2022": 3980763,
+    "2023": 5176839,
+    "2024": 6221385,
+    "2025": 5490169
   }
 };
 const TAB_ANIO = {
   "anioActual": 2026,
-  "mesesIncluidos": 11,
-  "acumuladoAnioActual": 83781897,
+  "mesesIncluidos": 12,
+  "acumuladoAnioActual": 93796789,
   "acumuladoMismoRangoAniosAnteriores": {
-    "2020": 24864828,
-    "2021": 31024691,
-    "2022": 43685861,
-    "2023": 52293686,
-    "2024": 60389074,
-    "2025": 68025346
-  },
-  "anioPasado": 2025,
-  "totalAnioPasado": 73515515,
-  "totalesAnioCompleto": {
     "2020": 26977355,
     "2021": 33704255,
     "2022": 47666624,
     "2023": 57470525,
     "2024": 66610459,
     "2025": 73515515
+  },
+  "anioPasado": 2026,
+  "totalAnioPasado": 93796789,
+  "totalesAnioCompleto": {
+    "2020": 26977355,
+    "2021": 33704255,
+    "2022": 47666624,
+    "2023": 57470525,
+    "2024": 66610459,
+    "2025": 73515515,
+    "2026": 93796789
   }
 };
 const TAB_PROPIEDADES = [
